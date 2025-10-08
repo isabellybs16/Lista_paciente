@@ -112,11 +112,11 @@ namespace Fila
                             Console.Write("Novo CEP: ");
                             pessoa[indice].CEP = int.Parse(Console.ReadLine());
 
-                            Console.Write("Possui necessidade ou deficiência? (1.Sim / 2.Não): ");
+                            Console.Write("Possui necessidade ou deficiência? (1= Possuo / 2= Não possuo): ");
                             string respPrioridade = Console.ReadLine();
                             pessoa[indice].Prioridade = (respPrioridade == "1") ? 2 : 1;
 
-                            Console.WriteLine("Dados atualizados!");
+                            Console.WriteLine("Atulização de dados concluida!");
                         }
                         else
                         {
